@@ -1,0 +1,27 @@
+.admin-layout {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.admin-main {
+  margin-left: 260px;
+  min-height: calc(100vh - 70px);
+  padding-top: 0;
+  transition: margin-left 0.3s ease;
+}
+
+/* When sidebar is collapsed */
+.admin-main-collapsed {
+  margin-left: 80px;
+}
+
+@media (max-width: 768px) {
+  .admin-main {
+    margin-left: 80px;
+  }
+  
+  .admin-main-collapsed {
+    margin-left: 80px;
+  }
+}
+

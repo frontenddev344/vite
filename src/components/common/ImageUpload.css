@@ -1,0 +1,137 @@
+.image-upload-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.image-upload-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.image-upload-methods {
+  display: flex;
+  gap: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 4px;
+  background: #f8f9fa;
+}
+
+.upload-method-btn {
+  flex: 1;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-method-btn:hover {
+  background: white;
+  color: #646cff;
+}
+
+.upload-method-btn.active {
+  background: white;
+  color: #646cff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.image-upload-url {
+  width: 100%;
+}
+
+.image-url-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.image-url-input:focus {
+  outline: none;
+  border-color: #646cff;
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+}
+
+.image-url-input.input-error {
+  border-color: #dc3545;
+}
+
+.image-upload-file {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.image-file-input {
+  display: none;
+}
+
+.image-upload-hint {
+  font-size: 12px;
+  color: #666;
+}
+
+.image-preview-container {
+  margin-top: 8px;
+}
+
+.image-preview-wrapper {
+  position: relative;
+  display: inline-block;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f8f9fa;
+}
+
+.image-preview {
+  display: block;
+  max-width: 200px;
+  max-height: 200px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.image-remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.image-remove-btn:hover {
+  background: rgba(220, 53, 69, 0.9);
+  transform: scale(1.1);
+}
+
+.image-upload-error {
+  font-size: 12px;
+  color: #dc3545;
+  margin-top: -4px;
+}
+
